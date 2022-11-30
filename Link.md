@@ -7,3 +7,4 @@
 
 ## Raspberry PI Zero
 * [📷カメラモジュールを使ってOpenCVでキャプチャする - ⭐](https://zenn.dev/kotaproj/books/raspberrypi-tips/viewer/400_kiso_camera)
+* [HeadLess環境のRaspberryPi Zero WHで顔検出が出来るまで](https://qiita.com/linyixian/items/ec8daedf41cf337b6127)

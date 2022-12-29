@@ -1,5 +1,3 @@
-# Link Page
-
 ## TWE
 * [TWE-LITEのUART（シリアル）送信](TWE-LITEのUART（シリアル）送信)
 * [TWE-LITEのステータス受信をモニタリング](https://jumbleat.com/2016/08/07/twe-lite-serial_rx/)

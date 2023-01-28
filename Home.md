@@ -1,5 +1,5 @@
 Welcome to the rcj-2023 wiki!
-#　ルール
+# ルール
 https://robocupjuniortc.github.io/soccer-rules/master/rules.html
 # Linkページの編集の仕方
 * タイトルとURLを記載する．

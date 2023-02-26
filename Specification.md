@@ -38,5 +38,7 @@ TODO
 
 ## RP2040 Stamp
 - [購入先](https://shop.pimoroni.com/products/rp2040-stamp)
+![image](https://user-images.githubusercontent.com/51017077/221398985-ca4cdea2-bf10-42aa-855f-a44e8e96c6e9.png)
+
 
 

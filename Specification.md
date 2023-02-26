@@ -38,7 +38,7 @@ TODO
 
 ## RP2040 Stamp
 - 購入先
-[RP2040 Stamp
- by Solder Party](https://shop.pimoroni.com/products/rp2040-stamp)
+
+[RP2040 Stamp by Solder Party](https://shop.pimoroni.com/products/rp2040-stamp)
 
 

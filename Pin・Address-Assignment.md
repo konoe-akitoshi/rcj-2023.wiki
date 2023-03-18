@@ -1,3 +1,19 @@
+## I2C Address
+
+| Address | Device                   |
+| :------ | :----------------------- |
+| 0x0A    | Motor Driver (Atmega328) |
+| 0x10    | Camera Master (RP2040)   |
+| 0x21    | Camera 1 (M1n)           |
+| 0x22    | Camera 2 (M1n)           |
+| 0x23    | Camera 3 (M1n)           |
+| 0x24    | Camera 4 (M1n)           |
+| 0x27    | I/O EXP (PCF8574)        |
+| 0x28    | IMU (BNO055)             |
+| 0x29    | ToF (VL6180)             |
+| 0x3C    | OLED (SSD1306)           |
+| 0x3E    | LCD (ST7032)             |
+
 ## RP2040 (main)
 
 | Pin | Port | Mode     | Function    |             |              |

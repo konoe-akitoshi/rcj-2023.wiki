@@ -4,6 +4,7 @@
 | :------ | :----------------------- |
 | 0x0A    | Motor Driver (Atmega328) |
 | 0x10    | Camera Master (RP2040)   |
+| 0x11    | Terminal  (wio-termianl) |
 | 0x21    | Camera 1 (M1n)           |
 | 0x22    | Camera 2 (M1n)           |
 | 0x23    | Camera 3 (M1n)           |
